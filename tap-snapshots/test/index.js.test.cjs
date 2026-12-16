@@ -40,6 +40,8 @@ exports[`test/index.js TAP queries #a *:root > #a *:root 1`] = `
           "value": "a",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -61,7 +63,6 @@ exports[`test/index.js TAP queries #a *:root > #a *:root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         Universal {
           "parent": <*ref_1>,
@@ -173,6 +174,8 @@ exports[`test/index.js TAP queries #a > :root > #a > :root 1`] = `
           "value": "a",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -195,7 +198,6 @@ exports[`test/index.js TAP queries #a > :root > #a > :root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Pseudo {
           "nodes": Array [],
@@ -287,6 +289,8 @@ exports[`test/index.js TAP queries #a ~ :root > #a ~ :root 1`] = `
           "value": "a",
         },
         Combinator {
+          "_constructed": true,
+          "_value": "~",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -309,7 +313,6 @@ exports[`test/index.js TAP queries #a ~ :root > #a ~ :root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": "~",
         },
         Pseudo {
           "nodes": Array [],
@@ -651,6 +654,8 @@ exports[`test/index.js TAP queries #bar > * > #bar > * 1`] = `
           "value": "bar",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -673,7 +678,6 @@ exports[`test/index.js TAP queries #bar > * > #bar > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -2903,6 +2907,8 @@ exports[`test/index.js TAP queries * :root > * :root 1`] = `
           "value": "*",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -2924,7 +2930,6 @@ exports[`test/index.js TAP queries * :root > * :root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         Pseudo {
           "nodes": Array [],
@@ -3084,6 +3089,8 @@ exports[`test/index.js TAP queries * > * > * > * 1`] = `
           "value": "*",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -3106,7 +3113,6 @@ exports[`test/index.js TAP queries * > * > * > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -3197,6 +3203,8 @@ exports[`test/index.js TAP queries * > :root > * > :root 1`] = `
           "value": "*",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -3219,7 +3227,6 @@ exports[`test/index.js TAP queries * > :root > * > :root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Pseudo {
           "nodes": Array [],
@@ -3340,6 +3347,8 @@ exports[`test/index.js TAP queries *:has(* > #bar) > *:has(* > #bar) 1`] = `
                     "value": "*",
                   },
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_2>,
                     "raws": Object {
                       "spaces": Object {
@@ -3362,7 +3371,6 @@ exports[`test/index.js TAP queries *:has(* > #bar) > *:has(* > #bar) 1`] = `
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   ID {
                     "parent": <*ref_2>,
@@ -3508,6 +3516,8 @@ exports[`test/index.js TAP queries *:has(> #bar) > *:has(> #bar) 1`] = `
                 "lastEach": 1,
                 "nodes": Array [
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_2>,
                     "source": Object {
                       "end": Object {
@@ -3525,7 +3535,6 @@ exports[`test/index.js TAP queries *:has(> #bar) > *:has(> #bar) 1`] = `
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   ID {
                     "parent": <*ref_2>,
@@ -3683,6 +3692,8 @@ exports[`test/index.js TAP queries *:root > *:empty:not(*[name^=a], #b) > *:root
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -3705,7 +3716,6 @@ exports[`test/index.js TAP queries *:root > *:empty:not(*[name^=a], #b) > *:root
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -4030,6 +4040,8 @@ exports[`test/index.js TAP queries .bundled ~ * > .bundled ~ * 1`] = `
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": "~",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -4052,7 +4064,6 @@ exports[`test/index.js TAP queries .bundled ~ * > .bundled ~ * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": "~",
         },
         Universal {
           "parent": <*ref_1>,
@@ -4144,6 +4155,8 @@ exports[`test/index.js TAP queries .bundled ~ :not(.workspace) > .bundled ~ :not
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": "~",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -4166,7 +4179,6 @@ exports[`test/index.js TAP queries .bundled ~ :not(.workspace) > .bundled ~ :not
             "before": "",
           },
           "type": "combinator",
-          "value": "~",
         },
         Pseudo {
           "nestedNode": &ref_3 Root {
@@ -4314,6 +4326,8 @@ exports[`test/index.js TAP queries .dev * > .dev * 1`] = `
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -4335,7 +4349,6 @@ exports[`test/index.js TAP queries .dev * > .dev * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         Universal {
           "parent": <*ref_1>,
@@ -4634,6 +4647,8 @@ exports[`test/index.js TAP queries .workspace > * > .workspace > * 1`] = `
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -4656,7 +4671,6 @@ exports[`test/index.js TAP queries .workspace > * > .workspace > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -4817,6 +4831,8 @@ exports[`test/index.js TAP queries .workspace ~ * > .workspace ~ * 1`] = `
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": "~",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -4839,7 +4855,6 @@ exports[`test/index.js TAP queries .workspace ~ * > .workspace ~ * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": "~",
         },
         Universal {
           "parent": <*ref_1>,
@@ -4960,6 +4975,8 @@ exports[`test/index.js TAP queries .workspace:has(* #lorem, ~ #b) > .workspace:h
                     "value": "*",
                   },
                   Combinator {
+                    "_constructed": true,
+                    "_value": " ",
                     "parent": <*ref_2>,
                     "raws": Object {
                       "spaces": Object {},
@@ -4981,7 +4998,6 @@ exports[`test/index.js TAP queries .workspace:has(* #lorem, ~ #b) > .workspace:h
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": " ",
                   },
                   ID {
                     "parent": <*ref_2>,
@@ -5027,6 +5043,8 @@ exports[`test/index.js TAP queries .workspace:has(* #lorem, ~ #b) > .workspace:h
                 "lastEach": 1,
                 "nodes": Array [
                   Combinator {
+                    "_constructed": true,
+                    "_value": "~",
                     "parent": <*ref_4>,
                     "source": Object {
                       "end": Object {
@@ -5044,7 +5062,6 @@ exports[`test/index.js TAP queries .workspace:has(* #lorem, ~ #b) > .workspace:h
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": "~",
                   },
                   ID {
                     "parent": <*ref_4>,
@@ -5191,6 +5208,8 @@ exports[`test/index.js TAP queries .workspace:has(> * > #lorem) > .workspace:has
                 "lastEach": 1,
                 "nodes": Array [
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_2>,
                     "source": Object {
                       "end": Object {
@@ -5208,7 +5227,6 @@ exports[`test/index.js TAP queries .workspace:has(> * > #lorem) > .workspace:has
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   Universal {
                     "parent": <*ref_2>,
@@ -5231,6 +5249,8 @@ exports[`test/index.js TAP queries .workspace:has(> * > #lorem) > .workspace:has
                     "value": "*",
                   },
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_2>,
                     "raws": Object {
                       "spaces": Object {
@@ -5253,7 +5273,6 @@ exports[`test/index.js TAP queries .workspace:has(> * > #lorem) > .workspace:has
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   ID {
                     "parent": <*ref_2>,
@@ -6633,6 +6652,8 @@ exports[`test/index.js TAP queries :is(#a, #b) > * > :is(#a, #b) > * 1`] = `
           "value": ":is",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_4>,
           "raws": Object {
             "spaces": Object {
@@ -6655,7 +6676,6 @@ exports[`test/index.js TAP queries :is(#a, #b) > * > :is(#a, #b) > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_4>,
@@ -8156,6 +8176,8 @@ exports[`test/index.js TAP queries :root #bar > * > :root #bar > * 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -8177,7 +8199,6 @@ exports[`test/index.js TAP queries :root #bar > * > :root #bar > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         ID {
           "parent": <*ref_1>,
@@ -8200,6 +8221,8 @@ exports[`test/index.js TAP queries :root #bar > * > :root #bar > * 1`] = `
           "value": "bar",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8222,7 +8245,6 @@ exports[`test/index.js TAP queries :root #bar > * > :root #bar > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -8314,6 +8336,8 @@ exports[`test/index.js TAP queries :root #bar:semver(1) > * > :root #bar:semver(
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -8335,7 +8359,6 @@ exports[`test/index.js TAP queries :root #bar:semver(1) > * > :root #bar:semver(
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         ID {
           "parent": <*ref_1>,
@@ -8386,6 +8409,8 @@ exports[`test/index.js TAP queries :root #bar:semver(1) > * > :root #bar:semver(
           "value": ":semver",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8408,7 +8433,6 @@ exports[`test/index.js TAP queries :root #bar:semver(1) > * > :root #bar:semver(
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -8500,6 +8524,8 @@ exports[`test/index.js TAP queries :root #bar:semver(1) ~ * > :root #bar:semver(
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": " ",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {},
@@ -8521,7 +8547,6 @@ exports[`test/index.js TAP queries :root #bar:semver(1) ~ * > :root #bar:semver(
             "before": "",
           },
           "type": "combinator",
-          "value": " ",
         },
         ID {
           "parent": <*ref_1>,
@@ -8572,6 +8597,8 @@ exports[`test/index.js TAP queries :root #bar:semver(1) ~ * > :root #bar:semver(
           "value": ":semver",
         },
         Combinator {
+          "_constructed": true,
+          "_value": "~",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8594,7 +8621,6 @@ exports[`test/index.js TAP queries :root #bar:semver(1) ~ * > :root #bar:semver(
             "before": "",
           },
           "type": "combinator",
-          "value": "~",
         },
         Universal {
           "parent": <*ref_1>,
@@ -8686,6 +8712,8 @@ exports[`test/index.js TAP queries :root > #bar > * > :root > #bar > * 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8708,7 +8736,6 @@ exports[`test/index.js TAP queries :root > #bar > * > :root > #bar > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ID {
           "parent": <*ref_1>,
@@ -8731,6 +8758,8 @@ exports[`test/index.js TAP queries :root > #bar > * > :root > #bar > * 1`] = `
           "value": "bar",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8753,7 +8782,6 @@ exports[`test/index.js TAP queries :root > #bar > * > :root > #bar > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -8845,6 +8873,8 @@ exports[`test/index.js TAP queries :root > #bar > :root > #bar 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8867,7 +8897,6 @@ exports[`test/index.js TAP queries :root > #bar > :root > #bar 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ID {
           "parent": <*ref_1>,
@@ -8959,6 +8988,8 @@ exports[`test/index.js TAP queries :root > * > :root > * 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -8981,7 +9012,6 @@ exports[`test/index.js TAP queries :root > * > :root > * 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -9073,6 +9103,8 @@ exports[`test/index.js TAP queries :root > *.workspace > :root > *.workspace 1`]
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9095,7 +9127,6 @@ exports[`test/index.js TAP queries :root > *.workspace > :root > *.workspace 1`]
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -9208,6 +9239,8 @@ exports[`test/index.js TAP queries :root > *:has(* > #bar) > :root > *:has(* > #
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9230,7 +9263,6 @@ exports[`test/index.js TAP queries :root > *:has(* > #bar) > :root > *:has(* > #
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -9282,6 +9314,8 @@ exports[`test/index.js TAP queries :root > *:has(* > #bar) > :root > *:has(* > #
                     "value": "*",
                   },
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_2>,
                     "raws": Object {
                       "spaces": Object {
@@ -9304,7 +9338,6 @@ exports[`test/index.js TAP queries :root > *:has(* > #bar) > :root > *:has(* > #
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   ID {
                     "parent": <*ref_2>,
@@ -9442,6 +9475,8 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9464,7 +9499,6 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -9637,6 +9671,8 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
                     "type": "class",
                   },
                   Combinator {
+                    "_constructed": true,
+                    "_value": ">",
                     "parent": <*ref_6>,
                     "raws": Object {
                       "spaces": Object {
@@ -9659,7 +9695,6 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
                       "before": "",
                     },
                     "type": "combinator",
-                    "value": ">",
                   },
                   Attribute {
                     "_attribute": "name",
@@ -9733,6 +9768,8 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
           "value": ":is",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9755,7 +9792,6 @@ exports[`test/index.js TAP queries :root > *:is(.prod:not(:empty), .dev > [name=
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -9847,6 +9883,8 @@ exports[`test/index.js TAP queries :root > .workspace > *:not(#bar) > :root > .w
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9869,7 +9907,6 @@ exports[`test/index.js TAP queries :root > .workspace > *:not(#bar) > :root > .w
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -9893,6 +9930,8 @@ exports[`test/index.js TAP queries :root > .workspace > *:not(#bar) > :root > .w
           "type": "class",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -9915,7 +9954,6 @@ exports[`test/index.js TAP queries :root > .workspace > *:not(#bar) > :root > .w
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Universal {
           "parent": <*ref_1>,
@@ -10082,6 +10120,8 @@ exports[`test/index.js TAP queries :root > .workspace > :root > .workspace 1`] =
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10104,7 +10144,6 @@ exports[`test/index.js TAP queries :root > .workspace > :root > .workspace 1`] =
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -10197,6 +10236,8 @@ exports[`test/index.js TAP queries :root > .workspace:not(#b) > :root > .workspa
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10219,7 +10260,6 @@ exports[`test/index.js TAP queries :root > .workspace:not(#b) > :root > .workspa
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -10387,6 +10427,8 @@ exports[`test/index.js TAP queries :root > .workspace[name=a] > :root > .workspa
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10409,7 +10451,6 @@ exports[`test/index.js TAP queries :root > .workspace[name=a] > :root > .workspa
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -10527,6 +10568,8 @@ exports[`test/index.js TAP queries :root > .workspace[name=a][version=1.0.0] > :
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10549,7 +10592,6 @@ exports[`test/index.js TAP queries :root > .workspace[name=a][version=1.0.0] > :
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -10692,6 +10734,8 @@ exports[`test/index.js TAP queries :root > .workspace[version=1.0.0] > :root > .
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10714,7 +10758,6 @@ exports[`test/index.js TAP queries :root > .workspace[version=1.0.0] > :root > .
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ClassName {
           "_constructed": true,
@@ -10832,6 +10875,8 @@ exports[`test/index.js TAP queries :root > :empty > :root > :empty 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -10854,7 +10899,6 @@ exports[`test/index.js TAP queries :root > :empty > :root > :empty 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Pseudo {
           "nodes": Array [],
@@ -11016,6 +11060,8 @@ exports[`test/index.js TAP queries :root > :root > :root > :root 1`] = `
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -11038,7 +11084,6 @@ exports[`test/index.js TAP queries :root > :root > :root > :root 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Pseudo {
           "nodes": Array [],
@@ -11131,6 +11176,8 @@ exports[`test/index.js TAP queries :root > [name=bar] > :root > [name=bar] 1`] =
           "value": ":root",
         },
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "raws": Object {
             "spaces": Object {
@@ -11153,7 +11200,6 @@ exports[`test/index.js TAP queries :root > [name=bar] > :root > [name=bar] 1`] =
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         Attribute {
           "_attribute": "name",
@@ -14436,6 +14482,8 @@ exports[`test/index.js TAP queries > #a > > #a 1`] = `
       "lastEach": 1,
       "nodes": Array [
         Combinator {
+          "_constructed": true,
+          "_value": ">",
           "parent": <*ref_1>,
           "source": Object {
             "end": Object {
@@ -14453,7 +14501,6 @@ exports[`test/index.js TAP queries > #a > > #a 1`] = `
             "before": "",
           },
           "type": "combinator",
-          "value": ">",
         },
         ID {
           "parent": <*ref_1>,
