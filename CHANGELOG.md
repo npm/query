@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.1](https://github.com/npm/query/compare/v6.0.0...v6.0.1) (2026-12-18)
+### Dependencies
+* [`07aa6a3`](https://github.com/npm/query/commit/07aa6a3aecff4d53bff0677e86dab50a2b85ea0c) [#111](https://github.com/npm/query/pull/111) postcss-selector-parser@^7.1.7 (#111) (@jeffkl, @Copilot)
+### Chores
+* [`398bc47`](https://github.com/npm/query/commit/398bc47b14e7b55f9cd159844239a61551db0e8d) [#107](https://github.com/npm/query/pull/107) bump @npmcli/eslint-config from 6.0.1 to 7.0.0 (@dependabot[bot])
+* [`eb814a8`](https://github.com/npm/query/commit/eb814a87cdbe88284b7cc354aaeebbf86031a35a) [#114](https://github.com/npm/query/pull/114) bump @npmcli/template-oss from 5.3.0 to 5.4.0 (#114) (@dependabot[bot], @jeffkl, @Copilot)
+* [`92f1166`](https://github.com/npm/query/commit/92f11663066429e4daa7549912597c1ded99b9a6) [#106](https://github.com/npm/query/pull/106) postinstall for dependabot template-oss PR (@npm-cli-bot)
+
 ## [6.0.0](https://github.com/npm/query/compare/v5.0.0...v6.0.0) (2026-05-08)
 ### ⚠️ BREAKING CHANGES
 * `@npmcli/query` now supports node `^22.22.2 || ^24.15.0 || >=26.0.0`
