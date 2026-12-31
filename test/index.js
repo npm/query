@@ -1,8 +1,14 @@
 'use strict'
 /* eslint-disable max-len */
 
-const t = require('tap')
+const assert = require('node:assert/strict')
+const { snapshot, test } = require('node:test')
+const { inspect } = require('node:util')
 const { parser } = require('../lib/index.js')
+
+snapshot.setDefaultSnapshotSerializers([
+  value => inspect(value, { depth: null, maxArrayLength: null, sorted: true, compact: false }),
+])
 
 const checks = [
   [],
@@ -202,22 +208,18 @@ const throws = [
   [':vuln([severity~=medium])', { code: 'EQUERYATTR' }, ':vuln pseudo-class severity selector only accepts "=" operator'],
 ]
 
-t.test('queries', t => {
+test('queries', async t => {
   for (const [query] of checks) {
-    t.test(query, t => {
-      t.matchSnapshot(parser(query), query)
-      t.end()
+    await t.test(query || 'empty query', t => {
+      t.assert.snapshot(parser(query))
     })
   }
-  t.end()
 })
 
-t.test('throws', t => {
+test('throws', async t => {
   for (const [query, err, msg] of throws) {
-    t.test(query, t => {
-      t.throws(() => parser(query), err, msg)
-      t.end()
+    await t.test(query, () => {
+      assert.throws(() => parser(query), err, msg)
     })
   }
-  t.end()
 })

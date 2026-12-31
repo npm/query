@@ -4,12 +4,13 @@
   "description": "npm query parser and tools",
   "main": "lib/index.js",
   "scripts": {
-    "test": "tap",
+    "test": "node --test './test/**/*.js'",
+    "test:cover": "node --test --experimental-test-coverage --test-timeout=3000 --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-branches=100 './test/**/*.js'",
     "lint": "npm run eslint",
     "postlint": "template-oss-check",
     "template-oss-apply": "template-oss-apply --force",
     "lintfix": "npm run eslint -- --fix",
-    "snap": "tap",
+    "snap": "node --test --test-update-snapshots './test/**/*.js'",
     "posttest": "npm run lint",
     "eslint": "eslint \"**/*.{js,cjs,ts,mjs,jsx,tsx}\""
   },
@@ -41,12 +42,12 @@
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
     "version": "5.4.0",
-    "publish": true
+    "publish": true,
+    "testRunner": "node:test"
   },
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "5.4.0",
-    "tap": "^16.2.0"
+    "@npmcli/template-oss": "5.4.0"
   },
   "dependencies": {
     "postcss-selector-parser": "^7.1.7"
@@ -54,11 +55,5 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/npm/query.git"
-  },
-  "tap": {
-    "nyc-arg": [
-      "--exclude",
-      "tap-snapshots/**"
-    ]
   }
 }
